@@ -1,0 +1,217 @@
+.pagina-formulario {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px 64px;
+}
+
+.cartao-formulario {
+  width: 100%;
+  max-width: 720px;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra-suave);
+  padding: 32px 32px 28px;
+}
+
+.cabecalho-app {
+  margin-bottom: 24px;
+}
+
+.cabecalho-app h1 {
+  font-size: 22px;
+  color: var(--cor-texto);
+}
+
+.cabecalho-app p {
+  margin: 6px 0 0;
+  color: var(--cor-texto-suave);
+  font-size: 14px;
+}
+
+.secao-form {
+  margin-bottom: 24px;
+}
+
+.secao-form:last-of-type {
+  margin-bottom: 0;
+}
+
+.titulo-secao-form {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cor-primaria-escura);
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.campo {
+  margin-bottom: 16px;
+}
+
+.campo:last-child {
+  margin-bottom: 0;
+}
+
+.campo label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--cor-texto);
+  margin-bottom: 6px;
+}
+
+.grade-estados {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 16px;
+}
+
+@media (min-width: 560px) {
+  .grade-estados {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+select,
+.input-texto {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: var(--cor-texto);
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda-forte);
+  border-radius: var(--raio-pequeno);
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--cor-texto-suave) 50%),
+    linear-gradient(135deg, var(--cor-texto-suave) 50%, transparent 50%);
+  background-position: calc(100% - 18px) center, calc(100% - 13px) center;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  transition: border-color 0.15s ease;
+}
+
+select:hover,
+.input-texto:hover {
+  border-color: var(--cor-texto-fraco);
+}
+
+select:focus,
+.input-texto:focus {
+  border-color: var(--cor-primaria);
+}
+
+.grade-tipo-carreteiro {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.opcao-carreteiro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px 8px;
+  border: 1px solid var(--cor-borda-forte);
+  border-radius: var(--raio-pequeno);
+  background-color: var(--cor-superficie);
+  color: var(--cor-texto);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.opcao-carreteiro:hover {
+  border-color: var(--cor-primaria);
+  background-color: var(--cor-primaria-clara);
+}
+
+.opcao-carreteiro.selecionada {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  color: #ffffff;
+}
+
+.campo-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-pequeno);
+  cursor: pointer;
+  user-select: none;
+}
+
+.campo-check input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--cor-primaria);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.campo-check span {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--cor-texto);
+}
+
+.acoes-form {
+  margin-top: 28px;
+}
+
+.btn-primario {
+  width: 100%;
+  padding: 13px 18px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: var(--cor-primaria);
+  border: none;
+  border-radius: var(--raio-pequeno);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-primario:hover:not(:disabled) {
+  background-color: var(--cor-primaria-escura);
+}
+
+.btn-primario:disabled {
+  background-color: var(--cor-borda-forte);
+  cursor: not-allowed;
+}
+
+.mensagem-erro {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background-color: var(--cor-perigo-fundo);
+  color: var(--cor-perigo);
+  border-radius: var(--raio-pequeno);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .cartao-formulario {
+    padding: 22px 18px 22px;
+  }
+
+  .grade-estados {
+    grid-template-columns: 1fr;
+  }
+
+  .grade-tipo-carreteiro {
+    grid-template-columns: 1fr;
+  }
+}
